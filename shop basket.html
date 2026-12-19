@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق | Coffee Shop</title>
+    <link rel="stylesheet" href="style(index).css">
+    <link rel="stylesheet" href="style(shop basket).css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img class="logo" src="photos/zObeH.jpg" alt="coffe shop logo">
+        </div>
+        <div class="title">Coffee Shop</div>
+        <nav class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="shop basket.html" class="cart-link">
+                سلة التسوق
+                <span id="cartBadge" class="cart-badge">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+
+        <div class="cart-header">
+            <h1>سلة التسوق</h1>
+            <p class="cart-note">هذا موقع تعليمي — لا يتم تنفيذ طلبات حقيقية أو توصيل</p>
+        </div>
+
+        <!-- السلة فارغة -->
+        <div id="emptyCart" class="empty-cart" style="display: none;">
+            <div class="empty-icon">🛒</div>
+            <h2>سلتك فارغة</h2>
+            <p>لم تقم بإضافة أي منتجات بعد</p>
+            <a href="index.html" class="btn-primary">تصفح المنتجات</a>
+        </div>
+
+        <!-- محتوى السلة -->
+        <div id="cartContent" class="cart-content" style="display: none;">
+
+            <div class="cart-layout">
+
+                <!-- قائمة المنتجات -->
+                <div class="cart-items-section">
+                    <div class="section-title">
+                        <h2>المنتجات المضافة</h2>
+                        <button id="clearCartBtn" class="btn-clear">تفريغ السلة</button>
+                    </div>
+                    <div id="cartItems" class="cart-items">
+                        <!-- تُملأ من JavaScript -->
+                    </div>
+                </div>
+
+                <!-- ملخص الطلب + الدفع -->
+                <div class="cart-summary-section">
+                    <div class="summary-card">
+                        <h2>ملخص الطلب</h2>
+
+                        <div class="summary-row">
+                            <span>عدد المنتجات</span>
+                            <span id="summaryCount">0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>المجموع الفرعي</span>
+                            <span id="summarySubtotal">0 ر.س</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>الإجمالي</span>
+                            <span id="summaryTotal">0 ر.س</span>
+                        </div>
+
+                        <hr>
+
+                        <h3>طريقة الدفع (وهمية)</h3>
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span>بطاقة ائتمان / مدى</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="apple">
+                                <span>Apple Pay</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="transfer">
+                                <span>تحويل بنكي</span>
+                            </label>
+                        </div>
+
+                        <div id="cardForm" class="card-form">
+                            <input type="text" placeholder="اسم حامل البطاقة" id="cardName">
+                            <input type="text" placeholder="رقم البطاقة (وهمي)" id="cardNumber" maxlength="19">
+                            <div class="card-row">
+                                <input type="text" placeholder="MM/YY" id="cardExpiry" maxlength="5">
+                                <input type="text" placeholder="CVV" id="cardCvv" maxlength="3">
+                            </div>
+                        </div>
+
+                        <button id="checkoutBtn" class="btn-checkout">إتمام الطلب (تعليمي)</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- رسالة النجاح الوهمية -->
+        <div id="successMessage" class="success-message" style="display: none;">
+            <div class="success-icon">✓</div>
+            <h2>تم استلام طلبك (تعليمي)</h2>
+            <p>شكراً لك! هذا موقع تعليمي فقط ولا يتم تنفيذ أي طلبات حقيقية أو خصم مبالغ.</p>
+            <a href="index.html" class="btn-primary">العودة للرئيسية</a>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h3>Coffee Shop</h3>
+                <p>
+                    موقع تعليمي عن القهوة — أنواعها، طرق تحضيرها، وأدواتها.
+                    لا يوجد طلبات حقيقية أو توصيل.
+                </p>
+            </div>
+            <div class="footer-section links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop basket.html">سلة التسوق</a></li>
+                    <li><a href="#">عن الموقع</a></li>
+                    <li><a href="#">تواصل معنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h4>تواصل معنا</h4>
+                <p>GitHub: تابع آخر التحديثات</p>
+                <p>Email: nouflexxtebbones@gmail.com</p>
+                <div class="social-icons">
+                    <a href="#" title="GitHub">GH</a>
+                    <a href="#" title="Twitter">X</a>
+                    <a href="#" title="Instagram">IG</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Coffee Shop — جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="script(shop basket).js"></script>
+
+</body>
+</html>

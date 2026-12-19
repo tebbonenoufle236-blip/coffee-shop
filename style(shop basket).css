@@ -1,0 +1,398 @@
+/* ========== صفحة سلة التسوق ========== */
+
+.cart-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto 60px;
+    padding: 0 10px;
+    min-height: 60vh;
+}
+
+.cart-header {
+    margin-bottom: 30px;
+}
+
+.cart-header h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.cart-note {
+    color: #c9a27e;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* السلة فارغة */
+.empty-cart {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.empty-icon {
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+.empty-cart h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.empty-cart p {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #000;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #c9a27e;
+    color: #111;
+}
+
+/* تخطيط السلة */
+.cart-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.cart-items-section {
+    flex: 1;
+    min-width: 0;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    font-size: 20px;
+    color: #222;
+}
+
+.btn-clear {
+    background: transparent;
+    border: 1px solid #e74c3c;
+    color: #e74c3c;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-clear:hover {
+    background: #e74c3c;
+    color: white;
+}
+
+/* بطاقة منتج في السلة */
+.cart-item {
+    display: flex;
+    gap: 16px;
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    margin-bottom: 14px;
+    align-items: center;
+}
+
+.cart-item-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.cart-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.cart-item-info h3 {
+    font-size: 17px;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+.cart-item-info .category {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+.cart-item-info .price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #c9a27e;
+}
+
+.cart-item-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.quantity-control button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: #000;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.quantity-control button:hover {
+    background: #c9a27e;
+}
+
+.quantity-control span {
+    min-width: 28px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.item-total {
+    font-size: 15px;
+    font-weight: bold;
+    color: #222;
+}
+
+.btn-remove {
+    background: transparent;
+    border: none;
+    color: #e74c3c;
+    cursor: pointer;
+    font-size: 13px;
+    text-decoration: underline;
+    padding: 0;
+}
+
+.btn-remove:hover {
+    color: #c0392b;
+}
+
+/* ملخص الطلب */
+.cart-summary-section {
+    width: 340px;
+    flex-shrink: 0;
+}
+
+.summary-card {
+    background: white;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 20px;
+}
+
+.summary-card h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.summary-card h3 {
+    font-size: 15px;
+    margin: 16px 0 12px;
+    color: #444;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #555;
+}
+
+.summary-row.total {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+    margin-top: 8px;
+}
+
+.summary-card hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 16px 0;
+}
+
+/* طرق الدفع */
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.payment-option:hover {
+    background: #f0e6d8;
+}
+
+.payment-option input {
+    accent-color: #c9a27e;
+}
+
+.card-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.card-form input {
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    direction: ltr;
+    text-align: left;
+}
+
+.card-form input:focus {
+    border-color: #c9a27e;
+}
+
+.card-row {
+    display: flex;
+    gap: 10px;
+}
+
+.card-row input {
+    flex: 1;
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 14px;
+    background: #000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-checkout:hover {
+    background: #c9a27e;
+    color: #111;
+}
+
+/* رسالة النجاح */
+.success-message {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.success-icon {
+    width: 70px;
+    height: 70px;
+    background: #27ae60;
+    color: white;
+    font-size: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.success-message h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.success-message p {
+    color: #666;
+    margin-bottom: 25px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+/* موبايل */
+@media (max-width: 800px) {
+    .cart-layout {
+        flex-direction: column;
+    }
+
+    .cart-summary-section {
+        width: 100%;
+    }
+
+    .summary-card {
+        position: static;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+
+    .cart-item-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 8px;
+    }
+}
